@@ -1,0 +1,1 @@
+scp target/app.jar user@serveur:/opt/apps/
